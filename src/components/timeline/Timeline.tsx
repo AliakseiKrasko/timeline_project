@@ -2,6 +2,7 @@ import { useState } from "react";
 import Slider from "./Slider";
 import { timelineData } from "../../data/timeline";
 import Circle from "./Circle";
+import "../../components/timeline/Timeline.scss"
 
 export const Timeline = () => {
     const [activeIndex, setActiveIndex] = useState(0);
@@ -24,8 +25,7 @@ export const Timeline = () => {
 
 
             <div className="timeline__years">
-                <span className="timeline__year timeline__year--left">{firstRange}</span>
-                <span className="timeline__year timeline__year--right">{lastRange}</span>
+                <span className="timeline__year">{timelineData[activeIndex].range}</span>
             </div>
 
 

@@ -1,9 +1,9 @@
 .circle {
   position: relative;
   margin: 40px auto;
-  border: 2px dashed #ccc;
+  border: 1px solid #42567A;
   border-radius: 50%;
-  background: rgba(0, 0, 0, 0.02);
+  z-index: 50;
 
   display: flex;
   align-items: center;
@@ -13,18 +13,21 @@
 .circle__point {
   position: absolute;
   border-radius: 50%;
-  background: #007bff;
-  color: #fff;
-  font-size: 14px;
-  font-weight: bold;
+  background: #42567a;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 51;
+
   display: flex;
   align-items: center;
   justify-content: center;
-  cursor: pointer;
-  transition: transform 0.3s ease, background 0.3s ease;
+  color: #42567a;
+  font-weight: bold;
+  font-size: 16px;
 }
 
 .circle__point.active {
-  transform: translate(-50%, -50%) scale(1.3);
-  background: #ff5722;
+  background: #fff;
+  border: 1px solid #42567a;
+  color: #42567a;
 }

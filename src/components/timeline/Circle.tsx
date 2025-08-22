@@ -22,9 +22,9 @@ const Circle: React.FC<CircleProps> = ({
                                            items,
                                            activeIndex,
                                            setActiveIndex,
-                                           size = 300,
+                                           size = 600,
                                        }) => {
-    const radius = size / 2 - 30;
+    const radius = size / 2
 
     return (
         <div className="circle" style={{ width: size, height: size }}>
@@ -40,13 +40,17 @@ const Circle: React.FC<CircleProps> = ({
                         style={{
                             left: `${x}px`,
                             top: `${y}px`,
-                            width: "40px",
-                            height: "40px",
+                            width: activeIndex === index ? "56px" : "8px",
+                            height: activeIndex === index ? "56px" : "8px",
                             transform: "translate(-50%, -50%)",
                         }}
                         onClick={() => setActiveIndex(index)}
                     >
-                        {item.range}
+                        {activeIndex === index && (
+                            <>
+                                <span>{item.range}</span>
+                            </>
+                        )}
                     </div>
                 );
             })}

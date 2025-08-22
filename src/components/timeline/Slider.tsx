@@ -19,10 +19,11 @@ const Slider: FC<SliderProps> = ({ events }) => {
         <div className="slider">
             <Swiper
                 modules={[Navigation]}
-                spaceBetween={40}
+                spaceBetween={10}
                 slidesPerView={3}
                 navigation
                 loop={false}
+                style={{ padding: "0 50px" }}
             >
                 {events.map((event, index) => (
                     <SwiperSlide key={index}>
